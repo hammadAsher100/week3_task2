@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "input": "Hi, I'm Ayesha Khan. My email is ayesha.khan@example.com. I was charged twice for my Pro subscription this month. Please refund the duplicate charge.",
+    "representative_output": {
+      "name": "Ayesha Khan",
+      "email": "ayesha.khan@example.com",
+      "issue_type": "billing",
+      "urgency": "medium",
+      "summary": "Customer reports a duplicate Pro subscription charge and requests a refund.",
+      "needs_human": true
+    }
+  },
+  {
+    "id": 2,
+    "input": "The app crashes every time I tap Upload Report after today's update. I can still log in, but I cannot upload any files.",
+    "representative_output": {
+      "name": null,
+      "email": null,
+      "issue_type": "technical",
+      "urgency": "high",
+      "summary": "The app crashes when Upload Report is selected, preventing file uploads.",
+      "needs_human": true
+    }
+  },
+  {
+    "id": 3,
+    "input": "My package was supposed to arrive yesterday, but tracking still says 'in transit'. Can you tell me what is happening?",
+    "representative_output": {
+      "name": null,
+      "email": null,
+      "issue_type": "shipping",
+      "urgency": "medium",
+      "summary": "Customer reports a package is late and tracking still shows it in transit.",
+      "needs_human": true
+    }
+  },
+  {
+    "id": 4,
+    "input": "I forgot my password and no longer have access to the phone number on my account. My name is Bilal Ahmed.",
+    "representative_output": {
+      "name": "Bilal Ahmed",
+      "email": null,
+      "issue_type": "account",
+      "urgency": "medium",
+      "summary": "Customer cannot reset the password because the registered phone number is unavailable.",
+      "needs_human": true
+    }
+  },
+  {
+    "id": 5,
+    "input": "Hello support, I cancelled my order five minutes after placing it, but the payment has not been reversed yet. I would like a refund.",
+    "representative_output": {
+      "name": null,
+      "email": null,
+      "issue_type": "refund",
+      "urgency": "medium",
+      "summary": "Customer cancelled an order shortly after purchase and is waiting for the payment reversal.",
+      "needs_human": true
+    }
+  }
+]
